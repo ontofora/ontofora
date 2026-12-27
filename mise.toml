@@ -1,0 +1,8 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d" # A compromised release is usually caught within days.
+
+[tools]
+"github:gitkb/meta" = "latest"
+uv = "latest" # It installs qms.
+"pypi:ontofora-qms" = { version = "latest", python = "3.15", minimum_release_age = "0s" }
